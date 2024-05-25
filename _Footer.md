@@ -1,1 +1,0 @@
-[asas](myapp://quickcart.com/add_group?id=e0e7dcdd-bcfb-4101-9eb7-b5aab7d2c4fb)
